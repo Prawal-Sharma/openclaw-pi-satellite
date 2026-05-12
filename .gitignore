@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local config / secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.token
+
+# Logs and runtime files
+logs/
+*.log
+*.wav
+*.mp3
+*.aiff
+*.jpg
+*.jpeg
+*.tmp
+
+# macOS
+.DS_Store
+
+# OpenClaw local state
+.openclaw/
+MEMORY.md
+USER.md
+SOUL.md
+AGENTS.md
